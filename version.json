@@ -1,20 +1,20 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-21/PiratApp-1.0.20-21-universal.apk",
-  "sha256": "15168388f078a3efcedf057aaadb515c80115d2001cdfb15182d52e8b42c2800",
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-22/PiratApp-1.0.21-22-universal.apk",
+  "sha256": "8ff54aa9c6c3ceaf48b62d2558f538f2912ce6bc1418c7a08678fc2435c1c5d2",
   "apks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-21/PiratApp-1.0.20-21-armeabi-v7a.apk",
-      "sha256": "4f199e739a0987a176dfd9c877305eb4b43cd3fcdceb7480eacf0dea310e25c4"
+      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-22/PiratApp-1.0.21-22-armeabi-v7a.apk",
+      "sha256": "3309d8040fd99badea94e5f3d046cc3adc5c0c3fac03176a3935430a3649a40e"
     },
     "arm64-v8a": {
-      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-21/PiratApp-1.0.20-21-arm64-v8a.apk",
-      "sha256": "cb9a1f812fb57a33a7e47abf88343fc54e54c9d0ef9b3de45de827c6a7e63e45"
+      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-22/PiratApp-1.0.21-22-arm64-v8a.apk",
+      "sha256": "39c1328d13c3e5c5c816191d938abd9b302df49e85b024b62f270e257cc7815a"
     },
     "x86_64": {
-      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-21/PiratApp-1.0.20-21-x86_64.apk",
-      "sha256": "08faae5eb802f9d7c2c19b3a44f54cf70063033814d2975f53b9d3ddf58bf144"
+      "apkUrl": "https://github.com/psdani9xo/asdfghj/releases/download/app-22/PiratApp-1.0.21-22-x86_64.apk",
+      "sha256": "c7d962d50d206e853e150ae5030f9154583b4322f990dfc4364664804830b4c6"
     }
   }
 }
